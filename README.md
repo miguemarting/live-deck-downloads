@@ -2,7 +2,7 @@
 
 A Windows app that shows a live scoreboard on your second screen and keeps your match history and stats.
 
-### [Download the installer](https://github.com/miguemarting/live-deck-downloads/releases/download/v0.3.7/RL-Live-Deck-Setup-0.3.7.exe) · [Portable ZIP](https://github.com/miguemarting/live-deck-downloads/releases/download/v0.3.7/RL-Live-Deck-0.3.7.zip)
+### [Download the installer](https://github.com/miguemarting/live-deck-downloads/releases/download/v0.3.8/RL-Live-Deck-Setup-0.3.8.exe) · [Portable ZIP](https://github.com/miguemarting/live-deck-downloads/releases/download/v0.3.8/RL-Live-Deck-0.3.8.zip)
 
 **What you get**
 - Live scoreboard with goals, shots, saves, assists and the plays of the match.
@@ -19,7 +19,7 @@ The portable ZIP needs no installation: unzip it and open `RL Live Deck.cmd`.
 
 **Your data**
 - It only reads the data the game offers through its official Stats API, its replays and its log. It never presses keys or touches the game's memory.
-- Everything stays on your PC. When you open it, and once a day, the app asks this page if there is a new version; you can turn that off in Settings.
+- Everything stays on your PC. When you open it, and once a day, the app asks this page if there is a new version; you can turn that off in Settings. It is only downloaded and installed when you click "Update".
 - While the game sends its data, other computers on your network may be able to read it. Turn it off in Settings on public Wi-Fi.
 
 ---
@@ -28,7 +28,7 @@ The portable ZIP needs no installation: unzip it and open `RL Live Deck.cmd`.
 
 Una app de Windows que muestra el marcador en vivo en tu segunda pantalla y guarda tu historial y tus estadísticas.
 
-### [Descargar el instalador](https://github.com/miguemarting/live-deck-downloads/releases/download/v0.3.7/RL-Live-Deck-Setup-0.3.7.exe) · [ZIP sin instalar](https://github.com/miguemarting/live-deck-downloads/releases/download/v0.3.7/RL-Live-Deck-0.3.7.zip)
+### [Descargar el instalador](https://github.com/miguemarting/live-deck-downloads/releases/download/v0.3.8/RL-Live-Deck-Setup-0.3.8.exe) · [ZIP sin instalar](https://github.com/miguemarting/live-deck-downloads/releases/download/v0.3.8/RL-Live-Deck-0.3.8.zip)
 
 **Cómo empezar**
 1. Ejecuta el instalador. Windows puede decir «editor desconocido», porque no lleva firma digital: elige «Más información» y «Ejecutar de todas formas». Hazlo solo con archivos descargados de esta página.
@@ -39,7 +39,7 @@ El ZIP no necesita instalación: descomprímelo y abre `RL Live Deck.cmd`.
 
 **Tus datos**
 - Solo lee lo que el juego ofrece con su Stats API oficial, sus repeticiones y su registro. Nunca pulsa teclas ni toca la memoria del juego.
-- Todo se queda en tu PC. Al abrirla, y una vez al día, la app pregunta a esta página si hay una versión nueva; se puede apagar en Ajustes.
+- Todo se queda en tu PC. Al abrirla, y una vez al día, la app pregunta a esta página si hay una versión nueva; se puede apagar en Ajustes. Solo se descarga e instala cuando pulsas «Actualizar».
 - Mientras el juego envía sus datos, otros equipos de tu red podrían leerlos. Apágalo en Ajustes si usas una wifi pública.
 
 ---
