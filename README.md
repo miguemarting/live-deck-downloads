@@ -2,7 +2,7 @@
 
 A Windows app that shows a live scoreboard on your second screen and keeps your match history and stats.
 
-### [Download the installer](https://github.com/miguemarting/live-deck-downloads/releases/download/v0.3.9/RL-Live-Deck-Setup-0.3.9.exe) · [Portable ZIP](https://github.com/miguemarting/live-deck-downloads/releases/download/v0.3.9/RL-Live-Deck-0.3.9.zip)
+### [Download the installer](https://github.com/miguemarting/live-deck-downloads/releases/download/v0.3.10/RL-Live-Deck-Setup-0.3.10.exe) · [Portable ZIP](https://github.com/miguemarting/live-deck-downloads/releases/download/v0.3.10/RL-Live-Deck-0.3.10.zip)
 
 **What you get**
 - Live scoreboard with goals, shots, saves, assists and the plays of the match.
@@ -28,7 +28,7 @@ The portable ZIP needs no installation: unzip it and open `RL Live Deck.cmd`.
 
 Una app de Windows que muestra el marcador en vivo en tu segunda pantalla y guarda tu historial y tus estadísticas.
 
-### [Descargar el instalador](https://github.com/miguemarting/live-deck-downloads/releases/download/v0.3.9/RL-Live-Deck-Setup-0.3.9.exe) · [ZIP sin instalar](https://github.com/miguemarting/live-deck-downloads/releases/download/v0.3.9/RL-Live-Deck-0.3.9.zip)
+### [Descargar el instalador](https://github.com/miguemarting/live-deck-downloads/releases/download/v0.3.10/RL-Live-Deck-Setup-0.3.10.exe) · [ZIP sin instalar](https://github.com/miguemarting/live-deck-downloads/releases/download/v0.3.10/RL-Live-Deck-0.3.10.zip)
 
 **Cómo empezar**
 1. Ejecuta el instalador. Windows puede decir «editor desconocido», porque no lleva firma digital: elige «Más información» y «Ejecutar de todas formas». Hazlo solo con archivos descargados de esta página.
